@@ -7,7 +7,16 @@
 > 
 > 1. Click **[Download Pomodoro Timer.dmg](https://github.com/jaycode-tech/pomodoro-timer-mac/raw/main/Pomodoro%20Timer.dmg)**
 > 2. Double-click the downloaded DMG file.
-> 3. Drag **Pomodoro Timer** into your **Applications** folder and launch it!
+> 3. Drag **Pomodoro Timer** into your **Applications** folder.
+> 
+> > ⚠️ **macOS Security Note ("App cannot be opened")**  
+> > Because this open-source app is downloaded from the internet and isn't signed with an expensive Apple Developer ID certificate, macOS Gatekeeper attaches a **quarantine flag** (`com.apple.quarantine`) and prevents it from launching with an *"App cannot be opened"* error.  
+> >  
+> > To clear the quarantine attribute after copying the app to **Applications**, run this command in **Terminal**:  
+> > ```bash  
+> > sudo xattr -rd com.apple.quarantine "/Applications/Pomodoro Timer.app"  
+> > ```  
+> > Once executed, launch **Pomodoro Timer** from your Applications folder or Spotlight (`Cmd + Space`)!
 
 A sleek, native macOS Menu Bar Pomodoro Timer application built with **SwiftUI**, **AppKit**, and **AVFoundation**, featuring a modern **Dynamic Island** liquid glass interface, customizable presets, an extended 1–12 hour custom slider, and gentle synthesized audio alerts.
 

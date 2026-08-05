@@ -1,5 +1,14 @@
 # 🍅 Pomodoro Timer for macOS
 
+[![Download macOS DMG](https://img.shields.io/badge/Download-Pomodoro__Timer.dmg-007AFF?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/jaycode-tech/pomodoro-timer-mac/raw/main/Pomodoro%20Timer.dmg)
+
+> ### ⚡ **Quick Download & Installation**
+> Download the pre-built **[Pomodoro Timer.dmg](https://github.com/jaycode-tech/pomodoro-timer-mac/raw/main/Pomodoro%20Timer.dmg)** directly to get started immediately!
+> 
+> 1. Click **[Download Pomodoro Timer.dmg](https://github.com/jaycode-tech/pomodoro-timer-mac/raw/main/Pomodoro%20Timer.dmg)**
+> 2. Double-click the downloaded DMG file.
+> 3. Drag **Pomodoro Timer** into your **Applications** folder and launch it!
+
 A sleek, native macOS Menu Bar Pomodoro Timer application built with **SwiftUI**, **AppKit**, and **AVFoundation**, featuring a modern **Dynamic Island** liquid glass interface, customizable presets, an extended 1–12 hour custom slider, and gentle synthesized audio alerts.
 
 Developed by **Mate Apps**.
@@ -66,7 +75,7 @@ Before building or running the project, ensure you have:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/mateapps/pomodoro-timer-mac.git
+git clone https://github.com/jaycode-tech/pomodoro-timer-mac.git
 cd pomodoro-timer-mac
 ```
 

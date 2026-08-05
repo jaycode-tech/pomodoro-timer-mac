@@ -6,7 +6,6 @@
 # Build artifacts & caches
 .build/
 .module-cache/
-*.dmg
 *.app
 
 # Temporary files

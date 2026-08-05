@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Build artifacts & caches
+.build/
+.module-cache/
+*.dmg
+*.app
+
+# Temporary files
+*.tmp
+scratch/
